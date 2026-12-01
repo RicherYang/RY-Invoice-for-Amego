@@ -4,8 +4,8 @@ namespace RY\Invoice\Amego;
 
 defined('ABSPATH') or exit;
 
-use RY\General\V20261116\AbstractBasic;
-use RY\General\V20261116\Utils;
+use RY\General\V20261201\AbstractBasic;
+use RY\General\V20261201\Utils;
 use RY\Invoice\Amego\Admin\Admin;
 use RY\Invoice\Amego\WooCommerce\Fields;
 use RY\Invoice\Amego\WooCommerce\Invoice;
