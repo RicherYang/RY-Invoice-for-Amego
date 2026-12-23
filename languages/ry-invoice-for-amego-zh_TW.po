@@ -403,7 +403,7 @@ msgstr "取消開立中。<br>請耐心等待。"
 msgid "Cancel get"
 msgstr "取消開立"
 
-#: includes/ry-general/Page/html/log-info.php:65
+#: includes/ry-general/Page/html/log-info.php:66
 msgid "Download"
 msgstr "下載"
 
@@ -461,7 +461,7 @@ msgstr "台灣"
 msgid "Delay time (hours)"
 msgstr "延遲時間 ( 小時 )"
 
-#: includes/ry-general/Page/html/log-info.php:70
+#: includes/ry-general/Page/html/log-info.php:71
 msgid "Delete Permanently"
 msgstr "永久刪除"
 
@@ -473,11 +473,11 @@ msgstr "紀錄類別"
 msgid "Log Files"
 msgstr "紀錄檔案"
 
-#: includes/ry-general/Page/Logs.php:158
+#: includes/ry-general/Page/Logs.php:161
 msgid "Delete successful."
 msgstr "刪除成功。"
 
-#: includes/ry-general/Page/Logs.php:165
+#: includes/ry-general/Page/Logs.php:168
 msgid "Delete failed."
 msgstr "刪除失敗。"
 
@@ -523,7 +523,7 @@ msgid " (%s)"
 msgstr " (%s)"
 
 #. translators: %d: Number of days
-#: includes/ry-general/Page/html/log-info.php:74
+#: includes/ry-general/Page/html/log-info.php:77
 #, php-format
 msgid "Log file will delete after %d days"
 msgstr "紀錄檔案將在 %d 天後刪除"
